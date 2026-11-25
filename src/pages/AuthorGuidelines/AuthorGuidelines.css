@@ -1,0 +1,8 @@
+.guide { display: grid; grid-template-columns: 1.7fr 1fr; gap: var(--space-8); align-items: start; }
+.guide-block { margin-bottom: var(--space-7); }
+.guide-block h2 { font-size: 1.5rem; padding-bottom: var(--space-3); border-bottom: 2px solid var(--navy); }
+.guide__aside { position: sticky; top: calc(var(--nav-height) + var(--space-5)); background: var(--champagne); border-top: 3px solid var(--gold); padding: var(--space-5); }
+.guide__aside h2 { font-size: 1.3rem; }
+.guide__actions { display: grid; gap: var(--space-3); margin-bottom: var(--space-4); }
+@media (max-width: 960px) { .guide { grid-template-columns: 1fr; gap: var(--space-6); } .guide__aside { position: static; } }
+.guide__aside { border-radius: var(--radius); }

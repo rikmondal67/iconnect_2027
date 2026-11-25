@@ -1,0 +1,114 @@
+.countdown {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+}
+
+/* Countdown heading */
+
+.countdown__label {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+}
+
+/* Countdown items */
+
+.countdown__list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+}
+
+.countdown__list li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding-inline: clamp(0.6rem, 2vw, 1.25rem);
+}
+
+/* Subtle vertical separators */
+
+.countdown__list li + li {
+  border-left: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Countdown numbers */
+
+.countdown__value {
+  font-family: var(--font-heading);
+  font-size: clamp(1rem, 0.9rem + 0.5vw, 1.4rem);
+  font-weight: 600;
+  line-height: 1;
+  color: var(--white);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Days, Hours, Minutes, Seconds */
+
+.countdown__unit {
+  margin-top: 0.25rem;
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+}
+
+/* Tablet and mobile */
+
+@media (max-width: 640px) {
+  .countdown {
+    gap: 0.5rem 0.75rem;
+  }
+
+  .countdown__label {
+    font-size: 0.65rem;
+    letter-spacing: 0.06em;
+  }
+
+  .countdown__list li {
+    padding-inline: 0.65rem;
+  }
+
+  .countdown__value {
+    font-size: 1.1rem;
+  }
+
+  .countdown__unit {
+    font-size: 0.55rem;
+  }
+}
+
+/* Smaller mobile displays */
+
+@media (max-width: 480px) {
+  .countdown {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .countdown__list {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .countdown__list li {
+    padding-inline: 0.25rem;
+  }
+}

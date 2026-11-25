@@ -1,0 +1,4 @@
+.reg__tables { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-5); margin-bottom: var(--space-5); }
+.reg__note { max-width: 70ch; }
+.reg__info { display: grid; grid-template-columns: 1.3fr 1fr; gap: var(--space-8); align-items: start; }
+@media (max-width: 960px) { .reg__tables, .reg__info { grid-template-columns: 1fr; gap: var(--space-6); } }

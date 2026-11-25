@@ -1,0 +1,6 @@
+.about-conf__grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--space-8); align-items: start; }
+.about-conf__facts { margin: 0; border-top: 3px solid var(--navy); }
+.about-conf__facts div { padding: var(--space-4) 0; border-bottom: var(--border); }
+.about-conf__facts dt { font: 600 0.72rem/1 var(--font-body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--bronze); margin-bottom: var(--space-2); }
+.about-conf__facts dd { margin: 0; font: 600 1.15rem/1.35 var(--font-heading); color: var(--navy); }
+@media (max-width: 960px) { .about-conf__grid { grid-template-columns: 1fr; gap: var(--space-6); } }

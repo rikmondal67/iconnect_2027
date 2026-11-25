@@ -1,0 +1,6 @@
+.procd { display: grid; gap: var(--space-7); max-width: 74ch; }
+.procd h2 { font-size: 1.5rem; padding-bottom: var(--space-3); border-bottom: 2px solid var(--navy); }
+.procd__notice { background: var(--champagne); border-left: 4px solid var(--gold); padding: var(--space-5); }
+.procd__notice h2 { border-bottom: 0; padding-bottom: 0; }
+.procd__notice { border-radius: var(--radius); }
+.procd__notice h2 { padding-bottom: calc(var(--space-3) + var(--heading-rule-height)); }

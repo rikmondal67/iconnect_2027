@@ -126,6 +126,8 @@
 
 .nav__link {
   --nav-link-padding-x: 0.8rem;
+  --nav-underline-inset: 0.25rem;
+  --nav-underline-height: 3px;
 
   position: relative;
 
@@ -177,13 +179,12 @@
 .nav__link.is-active {
   color: var(--gold-soft, #e5d2ad);
 
-  /* Keep font weight unchanged to prevent layout shifts */
   font-weight: 500;
 }
 
 
 /* =========================================
-   SMOOTH UNDERLINE ANIMATION
+   WIDER AND CONSISTENT UNDERLINE ANIMATION
    ========================================= */
 
 .nav__link::after {
@@ -191,28 +192,30 @@
 
   position: absolute;
 
-  left: var(--nav-link-padding-x);
-  right: var(--nav-link-padding-x);
-
+  left: var(--nav-underline-inset);
   bottom: 3px;
 
-  height: 2px;
+  width: calc(
+    100% - var(--nav-underline-inset) -
+    var(--nav-underline-inset)
+  );
+
+  height: var(--nav-underline-height);
 
   background: var(--gold, #b8893b);
 
   border-radius: 2px;
 
-  /* Animate without changing the actual width */
   transform: scaleX(0);
   transform-origin: left center;
 
-  transition: transform 280ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: transform 300ms cubic-bezier(0.4, 0, 0.2, 1);
 
   pointer-events: none;
 }
 
 
-/* Expand underline on hover, focus and active state */
+/* Full underline on hover, focus and active state */
 
 .nav__link:hover::after,
 .nav__link:focus-visible::after,
@@ -608,7 +611,6 @@
     --nav-link-padding-x: 1.25rem;
 
     display: flex;
-
     justify-content: space-between;
 
     width: 100%;

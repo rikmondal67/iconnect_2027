@@ -183,7 +183,7 @@
   line-height: 1.12;
   letter-spacing: -0.02em;
 
-  color: var(--navy, #0b1f3a);
+  color: var(--navy, #493528);
 
   overflow-wrap: break-word;
 
@@ -210,7 +210,7 @@
 
   line-height: 1.5;
 
-  color: #79552f;
+  color: #121135;
 
   text-shadow: 0 1px 3px rgba(255, 255, 255, 0.5);
 }

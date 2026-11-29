@@ -20,7 +20,7 @@ export default function Sponsors({ showLink = true, alt = false }) {
   return (
     <Reveal as="section" className={`section ${alt ? "section--alt" : "section--white"} sponsors`} aria-labelledby="sponsors-title">
       <div className="container">
-        <SectionHeading id="sponsors-title" eyebrow="Our Partners" title="Sponsors & Technical Partners" />
+        <SectionHeading id="sponsors-title" eyebrow="Our Partners" title="Conference Partners" />
 
         <div className="sponsors__tier sponsors__tier--main">
           <h3 className="sponsors__tier-label">{main.role}</h3>
@@ -53,7 +53,7 @@ export default function Sponsors({ showLink = true, alt = false }) {
             <div className="sponsors__logos">{others.map((s) => (<Logo key={s.id} s={s} />))}</div>
           </div>
         )}
-        {showLink && <p><Link to="/sponsors" className="text-link">About our sponsors →</Link></p>}
+        {showLink && <p><Link to="/sponsors" className="text-link">View conference partners →</Link></p>}
       </div>
     </Reveal>
   );

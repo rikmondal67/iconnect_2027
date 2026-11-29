@@ -18,7 +18,7 @@ export default function AboutInstitute() {
           {organizer.description ? (
             <p>{organizer.description}</p>
           ) : (
-            <Placeholder>a short description of NIT Durgapur (set `organizer.description` in data/conference.js).</Placeholder>
+            <Placeholder>Further information about the organizing institute will be announced here.</Placeholder>
           )}
           {organizer.website && <a className="text-link" href={organizer.website} target="_blank" rel="noopener noreferrer">Visit institute website →</a>}
         </div>

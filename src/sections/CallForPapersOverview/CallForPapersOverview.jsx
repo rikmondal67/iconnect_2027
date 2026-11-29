@@ -17,7 +17,7 @@ export default function CallForPapersOverview() {
             using the IEEE double-column conference template. Review is double-blind and submission is through Microsoft CMT.
           </p>
           <div className="btn-row">
-            <Button variant="gold" {...linkProps(links.cmtSubmission, "/author-guidelines")}>Submit Paper</Button>
+            <Button variant="gold" {...linkProps(links.cmtSubmission, "/author-guidelines")}>{links.cmtSubmission ? "Submit Paper" : "Submission Guidelines"}</Button>
             <Button variant="outline" to="/call-for-papers">Explore Research Tracks</Button>
           </div>
         </div>
@@ -25,7 +25,7 @@ export default function CallForPapersOverview() {
           <span className="cfp__number">{researchTracks.length}</span>
           <span className="cfp__stat-label">research tracks</span>
           <span className="cfp__number cfp__number--small">6</span>
-          <span className="cfp__stat-label">pages maximum, including references</span>
+          <span className="cfp__stat-label">standard page limit, including references</span>
         </div>
       </div>
     </Reveal>

@@ -1,4 +1,27 @@
-.about-inst__grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: var(--space-8); align-items: center; }
-.about-inst__img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--radius); border-bottom: 4px solid var(--gold); }
-.about-inst__name { font: 600 var(--fs-h3) var(--font-heading); color: var(--navy); margin-bottom: var(--space-2); }
-@media (max-width: 960px) { .about-inst__grid { grid-template-columns: 1fr; gap: var(--space-6); } }
+.about-inst__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+.about-inst__img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border-bottom: 4px solid var(--gold);
+}
+
+.about-inst__name {
+  font: 600 var(--fs-h3) var(--font-heading);
+  color: var(--navy);
+  margin-bottom: var(--space-2);
+}
+
+@media (max-width: 960px) {
+  .about-inst__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}

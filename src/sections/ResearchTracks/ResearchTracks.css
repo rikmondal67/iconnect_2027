@@ -1,14 +1,67 @@
-.tracks__list { list-style: none; border-top: 2px solid var(--navy); }
-.tracks__item { display: grid; grid-template-columns: 5.5rem 1fr; gap: var(--space-5); padding: var(--space-5) 0; border-bottom: var(--border); transition: background-color var(--duration-ui) var(--ease), padding-left var(--duration-ui) var(--ease); }
-.tracks__item:hover { background: rgba(229, 210, 173, 0.25); padding-left: var(--space-3); }
-.tracks__num { font: 600 3rem/1 var(--font-heading); color: var(--gold); }
-.tracks__item h3 { margin-bottom: var(--space-2); font-size: 1.2rem; color: var(--navy); }
-.tracks__topics { list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-1) 0; }
-.tracks__topics li { color: var(--text); }
-.tracks__topics li:not(:last-child)::after { content: "·"; margin: 0 0.6rem; color: var(--gold); font-weight: 700; }
-.tracks__more { margin: var(--space-6) 0 0; }
-@media (max-width: 640px) {
-  .tracks__item { grid-template-columns: 1fr; gap: var(--space-2); }
-  .tracks__num { font-size: 2rem; }
+.tracks__list {
+  list-style: none;
+  border-top: 2px solid var(--navy);
 }
-@media (prefers-reduced-motion: reduce) { .tracks__item:hover { padding-left: 0; } }
+
+.tracks__item {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: var(--space-5);
+  padding: var(--space-5) 0;
+  border-bottom: var(--border);
+  transition: background-color var(--duration-ui) var(--ease), padding-left var(--duration-ui) var(--ease);
+}
+
+.tracks__item:hover {
+  background: rgba(229, 210, 173, 0.25);
+  padding-left: var(--space-3);
+}
+
+.tracks__num {
+  font: 600 3rem/1 var(--font-heading);
+  color: var(--gold);
+}
+
+.tracks__item h3 {
+  margin-bottom: var(--space-2);
+  font-size: 1.2rem;
+  color: var(--navy);
+}
+
+.tracks__topics {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) 0;
+}
+
+.tracks__topics li {
+  color: var(--text);
+}
+
+.tracks__topics li:not(:last-child)::after {
+  content: "·";
+  margin: 0 0.6rem;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.tracks__more {
+  margin: var(--space-6) 0 0;
+}
+
+@media (max-width: 640px) {
+  .tracks__item {
+    grid-template-columns: 1fr;
+    gap: var(--space-2);
+  }
+  .tracks__num {
+    font-size: 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tracks__item:hover {
+    padding-left: 0;
+  }
+}

@@ -17,6 +17,7 @@ export default function Registration() {
             {fees.periods.map((p) => (<FeeTable key={p.id} period={p} columns={fees.columns} />))}
           </div>
           <p className="reg__note muted">{fees.gstNote} Extra pages (up to two beyond six) are charged at INR {fees.extraPageCharge.toLocaleString("en-IN")} per page.</p>
+          <p className="muted">Early bird registration opens on 31 July 2027. Registration closes on 15 August 2027. The early bird cutoff and late registration period are yet to be announced.</p>
           <div className="btn-row">
             <Button variant="primary" {...linkProps(links.registration)}>Register Online</Button>
           </div>
@@ -32,10 +33,10 @@ export default function Registration() {
             </ul>
           </div>
           <div>
-            <h2>Policy</h2>
+            <h2>Transaction and Payment Policy</h2>
             <p>{fees.disclaimer}</p>
             <h3>Payment Instructions</h3>
-            <Placeholder>payment gateway link and bank transfer details (see data/links.js).</Placeholder>
+            <Placeholder>Online registration and payment instructions will be announced once available.</Placeholder>
           </div>
         </div>
       </section>

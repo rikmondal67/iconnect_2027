@@ -14,14 +14,14 @@ export default function About() {
           <div className="prose">
             <h2>Conference Overview</h2>
             {conference.overview.map((p) => (<p key={p.slice(0, 24)}>{p}</p>))}
-            <h2>Objectives</h2>
+            {conference.objectives.length > 0 && <h2>Objectives</h2>}
             {conference.objectives.length ? (
               <ul className="num-list">{conference.objectives.map((o) => (<li key={o}>{o}</li>))}</ul>
             ) : (
-              <Placeholder>conference objectives (set `objectives` in data/conference.js). The brochure does not list them.</Placeholder>
+              null
             )}
             <h2>Venue</h2>
-            {conference.venue ? <p>{conference.venue}</p> : <Placeholder>conference venue (set `venue` in data/conference.js).</Placeholder>}
+            {conference.venue ? <p>{conference.venue}</p> : <Placeholder>The conference venue will be announced once confirmed.</Placeholder>}
           </div>
           <aside className="about-page__aside" aria-label="Organizing institute">
             <span className="eyebrow">Organizing Institute</span>

@@ -6,7 +6,7 @@ import "./ImportantDates.css";
 
 export default function ImportantDates({ showHeading = true, showPending = false, showLink = true }) {
   return (
-    <Reveal as="section" className="section section--alt dates" aria-labelledby="dates-title">
+    <Reveal as="section" className="section section--alt dates" aria-labelledby={showHeading ? "dates-title" : undefined} aria-label={showHeading ? undefined : "Important dates"}>
       <div className="container">
         {showHeading && <SectionHeading id="dates-title" eyebrow="Mark Your Calendar" title="Important Dates" />}
         <ol className="timeline">

@@ -1,15 +1,15 @@
 // Author guidelines text from the brochure.
 export const guidelines = {
   intro:
-    "I-CoNNECT 2027 invites prospective authors to submit original research papers that are not being considered for publication and have not been published elsewhere. Use the standard double-column IEEE conference template to describe new theoretical and/or experimental research results in the listed research tracks (not limited to those areas).",
+    "I-CoNNECT 2027 invites original research papers presenting new theoretical and/or experimental results in the listed research tracks and related areas. Submissions must not have been published elsewhere or be under consideration for publication elsewhere. Authors must use the standard IEEE double-column conference template.",
   submission: [
     "Submit a full-length paper of no more than six (6) pages, inclusive of references, using the IEEE double-column conference template (LaTeX or Word, US letter).",
     "Up to two additional pages may be permitted with additional page charges.",
     "Clearly state the objectives of the work and its significance in advancing scientific and technical knowledge.",
   ],
   review: [
-    "Review is double-blind. Do not include author details or acknowledgements in the paper submitted for review. Avoid self-citations or other information that disclose the authors' identities.",
-    "Papers undergo a plagiarism check excluding references and quotes. Substantial overlap of more than 30% results in outright rejection.",
+    "All submissions undergo double-blind review. Do not include author details or acknowledgements in the paper submitted for review. Avoid self-citations or other information that disclose the authors' identities.",
+    "Papers undergo a plagiarism check excluding references and quotes. Papers with substantial overlap exceeding 30% will be rejected outright.",
   ],
   cmt: [
     "Submit through Microsoft CMT and include all authors in the portal.",

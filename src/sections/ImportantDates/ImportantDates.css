@@ -1,11 +1,67 @@
-.timeline { list-style: none; position: relative; margin: 0 0 0 0.5rem; padding-left: var(--space-6); border-left: 2px solid var(--gold); }
-.timeline__item { position: relative; display: grid; grid-template-columns: 13rem 1fr; gap: var(--space-4); padding: var(--space-4) 0; }
-.timeline__item::before { content: ""; position: absolute; left: calc(-1 * var(--space-6) - 7px); top: 1.5rem; width: 12px; height: 12px; background: var(--ivory); border: 2px solid var(--gold); border-radius: 50%; transition: background-color var(--duration-ui) var(--ease); }
-.timeline__item:hover::before { background: var(--gold); }
-.timeline__date { font: 600 1.15rem var(--font-heading); color: var(--navy); }
-.timeline__label { color: var(--text); }
-.timeline__item--event::before { background: var(--navy); border-color: var(--navy); }
-.timeline__item--event .timeline__date, .timeline__item--event .timeline__label { color: var(--bronze); font-weight: 600; }
-.timeline__item--pending .timeline__date { color: var(--text-muted); font-style: italic; }
-.dates__more { margin: var(--space-6) 0 0; }
-@media (max-width: 640px) { .timeline__item { grid-template-columns: 1fr; gap: var(--space-1); } }
+.timeline {
+  list-style: none;
+  position: relative;
+  margin: 0 0 0 0.5rem;
+  padding-left: var(--space-6);
+  border-left: 2px solid var(--gold);
+}
+
+.timeline__item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 13rem 1fr;
+  gap: var(--space-4);
+  padding: var(--space-4) 0;
+}
+
+.timeline__item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * var(--space-6) - 7px);
+  top: 1.5rem;
+  width: 12px;
+  height: 12px;
+  background: var(--ivory);
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  transition: background-color var(--duration-ui) var(--ease);
+}
+
+.timeline__item:hover::before {
+  background: var(--gold);
+}
+
+.timeline__date {
+  font: 600 1.15rem var(--font-heading);
+  color: var(--navy);
+}
+
+.timeline__label {
+  color: var(--text);
+}
+
+.timeline__item--event::before {
+  background: var(--navy);
+  border-color: var(--navy);
+}
+
+.timeline__item--event .timeline__date, .timeline__item--event .timeline__label {
+  color: var(--bronze);
+  font-weight: 600;
+}
+
+.timeline__item--pending .timeline__date {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.dates__more {
+  margin: var(--space-6) 0 0;
+}
+
+@media (max-width: 640px) {
+  .timeline__item {
+    grid-template-columns: 1fr;
+    gap: var(--space-1);
+  }
+}

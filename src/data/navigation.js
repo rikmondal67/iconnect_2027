@@ -18,6 +18,6 @@ export const navigation = [
     ],
   },
   { label: "Registration", to: "/registration" },
-  { label: "Sponsors", to: "/sponsors" },
+  { label: "Partners", to: "/sponsors" },
   { label: "Contact", to: "/contact" },
 ];

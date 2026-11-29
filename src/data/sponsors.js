@@ -1,12 +1,12 @@
 import { assets } from "./assets";
 
-// Order matters: SPARC is the main sponsor and is shown first and largest.
+// SPARC is displayed prominently; the brochure groups logos under Title Sponsors.
 export const sponsors = {
   main: {
     id: "sparc",
     name: "SPARC",
     fullName: "Scheme for Promotion of Academic and Research Collaboration",
-    role: "Main Sponsor",
+    role: "Title Sponsor",
     logo: assets.logos.sparc,
     url: null, // TODO: SPARC website URL
   },

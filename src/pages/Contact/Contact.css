@@ -1,3 +1,15 @@
-.contact-page { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-7); }
-.contact-page address { font-style: normal; }
-@media (max-width: 960px) { .contact-page { grid-template-columns: 1fr; } }
+.contact-page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-7);
+}
+
+.contact-page address {
+  font-style: normal;
+}
+
+@media (max-width: 960px) {
+  .contact-page {
+    grid-template-columns: 1fr;
+  }
+}

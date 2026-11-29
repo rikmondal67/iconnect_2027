@@ -1,16 +1,77 @@
-.fee-table { background: var(--white); border: var(--border); border-radius: var(--radius); padding: var(--space-5); box-shadow: var(--shadow-sm); }
-.fee-table h3 { margin-bottom: var(--space-3); }
-.fee-table table { font-size: 0.95rem; }
-.fee-table thead th { text-align: left; font: 600 var(--fs-sm) var(--font-body); letter-spacing: 0.06em; text-transform: uppercase; color: var(--bronze); padding: var(--space-3); border-bottom: 2px solid var(--navy); }
-.fee-table tbody th { text-align: left; font-weight: 600; color: var(--navy); }
-.fee-table tbody th, .fee-table td { padding: var(--space-3); border-bottom: var(--border); }
-.fee-table td { font-variant-numeric: tabular-nums; }
+.fee-table {
+  background: var(--white);
+  border: var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-sm);
+}
+
+.fee-table h3 {
+  margin-bottom: var(--space-3);
+}
+
+.fee-table table {
+  font-size: 0.95rem;
+}
+
+.fee-table thead th {
+  text-align: left;
+  font: 600 var(--fs-sm) var(--font-body);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--bronze);
+  padding: var(--space-3);
+  border-bottom: 2px solid var(--navy);
+}
+
+.fee-table tbody th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.fee-table tbody th, .fee-table td {
+  padding: var(--space-3);
+  border-bottom: var(--border);
+}
+
+.fee-table td {
+  font-variant-numeric: tabular-nums;
+}
 
 @media (max-width: 640px) {
-  .fee-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-  .fee-table tr { display: block; padding: var(--space-3) 0; border-bottom: var(--border); }
-  .fee-table tbody th, .fee-table td { display: flex; justify-content: space-between; gap: var(--space-4); border: 0; padding: var(--space-1) 0; }
-  .fee-table tbody th { padding-bottom: var(--space-2); font-size: 1.02rem; }
-  .fee-table td::before { content: attr(data-label); color: var(--text-muted); font-size: var(--fs-sm); }
+  .fee-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .fee-table tr {
+    display: block;
+    padding: var(--space-3) 0;
+    border-bottom: var(--border);
+  }
+  .fee-table tbody th, .fee-table td {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-4);
+    border: 0;
+    padding: var(--space-1) 0;
+  }
+  .fee-table tbody th {
+    padding-bottom: var(--space-2);
+    font-size: 1.02rem;
+  }
+  .fee-table td::before {
+    content: attr(data-label);
+    color: var(--text-muted);
+    font-size: var(--fs-sm);
+  }
 }
-.fee-table { min-width: 0; padding: clamp(.85rem, 2vw, 1.5rem); overflow-x: auto; }
+
+.fee-table {
+  min-width: 0;
+  padding: clamp(.85rem, 2vw, 1.5rem);
+  overflow-x: auto;
+}

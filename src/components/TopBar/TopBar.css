@@ -1,28 +1,138 @@
-.topbar { background: var(--white); border-bottom: var(--border); }
-.topbar__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-5); padding-block: var(--space-3); }
-.topbar__org { display: flex; align-items: center; gap: var(--space-4); text-decoration: none; color: var(--navy); min-width: 0; }
-.topbar__nit { height: 3.4rem; width: auto; }
-.topbar__org-text { display: flex; flex-direction: column; line-height: 1.3; font-size: var(--fs-sm); color: var(--text-muted); }
-.topbar__org-text strong { font: 600 clamp(0.95rem, 0.85rem + 0.5vw, 1.2rem)/1.2 var(--font-heading); color: var(--navy); }
-.topbar__partners { display: flex; align-items: flex-end; gap: var(--space-6); }
-.topbar__partner { margin: 0; display: flex; flex-direction: column; align-items: center; gap: var(--space-1); }
-.topbar__partner figcaption { font: 600 0.68rem/1 var(--font-body); letter-spacing: 0.1em; text-transform: uppercase; color: var(--bronze); white-space: nowrap; }
-.topbar__sparc { height: 3.4rem; width: auto; }
-.topbar__ieee { height: 2.6rem; width: auto; }
-.topbar__partner--main { padding-right: var(--space-6); border-right: 1px solid var(--rule); }
+.topbar {
+  background: var(--white);
+  border-bottom: var(--border);
+}
+
+.topbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+  padding-block: var(--space-3);
+}
+
+.topbar__org {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  text-decoration: none;
+  color: var(--navy);
+  min-width: 0;
+}
+
+.topbar__nit {
+  height: 3.4rem;
+  width: auto;
+}
+
+.topbar__org-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+.topbar__org-text strong {
+  font: 600 clamp(0.95rem, 0.85rem + 0.5vw, 1.2rem)/1.2 var(--font-heading);
+  color: var(--navy);
+}
+
+.topbar__partners {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-6);
+}
+
+.topbar__partner {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.topbar__partner figcaption {
+  font: 600 0.68rem/1 var(--font-body);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--bronze);
+  white-space: nowrap;
+}
+
+.topbar__sparc {
+  height: 3.4rem;
+  width: auto;
+}
+
+.topbar__ieee {
+  height: 2.6rem;
+  width: auto;
+}
+
+.topbar__partner--main {
+  padding-right: var(--space-6);
+  border-right: 1px solid var(--rule);
+}
 
 @media (max-width: 960px) {
-  .topbar__inner { flex-direction: column; align-items: flex-start; gap: var(--space-3); }
-  .topbar__partners { width: 100%; justify-content: space-between; gap: var(--space-4); }
-  .topbar__partner--main { padding-right: var(--space-4); }
-  .topbar__sparc { height: 2.8rem; }
-  .topbar__ieee { height: 2.2rem; }
-  .topbar__nit { height: 2.8rem; }
+  .topbar__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+  }
+  .topbar__partners {
+    width: 100%;
+    justify-content: space-between;
+    gap: var(--space-4);
+  }
+  .topbar__partner--main {
+    padding-right: var(--space-4);
+  }
+  .topbar__sparc {
+    height: 2.8rem;
+  }
+  .topbar__ieee {
+    height: 2.2rem;
+  }
+  .topbar__nit {
+    height: 2.8rem;
+  }
 }
-@media (max-width: 420px) { .topbar__org-text span { display: none; } }
-.topbar__nit { flex-shrink: 0; max-width: 35%; object-fit: contain; }
-.topbar__partners { min-width: 0; }
-.topbar__partner { min-width: 0; flex: 1; }
-.topbar__partner figcaption { white-space: normal; text-align: center; line-height: 1.3; }
-.topbar__partner img { object-fit: contain; }
-@media (max-width: 420px) { .topbar__org-text span { display: block; } }
+
+@media (max-width: 420px) {
+  .topbar__org-text span {
+    display: none;
+  }
+}
+
+.topbar__nit {
+  flex-shrink: 0;
+  max-width: 35%;
+  object-fit: contain;
+}
+
+.topbar__partners {
+  min-width: 0;
+}
+
+.topbar__partner {
+  min-width: 0;
+  flex: 1;
+}
+
+.topbar__partner figcaption {
+  white-space: normal;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.topbar__partner img {
+  object-fit: contain;
+}
+
+@media (max-width: 420px) {
+  .topbar__org-text span {
+    display: block;
+  }
+}

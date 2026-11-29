@@ -1,12 +1,73 @@
-.contact__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-7); }
-.contact h3 { padding-bottom: var(--space-3); border-bottom: 2px solid var(--navy); }
-.contact .rule-list { border-top: 0; }
-.contact__address { font-style: normal; margin-bottom: var(--space-4); }
-@media (max-width: 960px) { .contact__grid { grid-template-columns: 1fr; gap: var(--space-6); } }
-.contact__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 2rem); align-items: stretch; }
-.contact__grid > div { background: var(--white); border: var(--border); border-radius: var(--radius); padding: clamp(1rem, 2vw, 1.5rem); box-shadow: var(--shadow-sm); }
-.contact__grid h3 { min-height: calc(2.4em + var(--space-3) + var(--heading-rule-height)); margin-bottom: var(--space-4); border-bottom: 0; }
-.contact .rule-list li:first-child { padding-top: 0; }
-.contact .rule-list li:last-child { border-bottom: 0; padding-bottom: 0; }
-@media (max-width: 960px) { .contact__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .contact__grid > :last-child { grid-column: 1 / -1; } }
-@media (max-width: 640px) { .contact__grid { grid-template-columns: minmax(0, 1fr); } .contact__grid h3 { min-height: 0; } }
+.contact__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-7);
+}
+
+.contact h3 {
+  padding-bottom: var(--space-3);
+  border-bottom: 2px solid var(--navy);
+}
+
+.contact .rule-list {
+  border-top: 0;
+}
+
+.contact__address {
+  font-style: normal;
+  margin-bottom: var(--space-4);
+}
+
+@media (max-width: 960px) {
+  .contact__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
+
+.contact__grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 2rem);
+  align-items: stretch;
+}
+
+.contact__grid > div {
+  background: var(--white);
+  border: var(--border);
+  border-radius: var(--radius);
+  padding: clamp(1rem, 2vw, 1.5rem);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact__grid h3 {
+  min-height: calc(2.4em + var(--space-3) + var(--heading-rule-height));
+  margin-bottom: var(--space-4);
+  border-bottom: 0;
+}
+
+.contact .rule-list li:first-child {
+  padding-top: 0;
+}
+
+.contact .rule-list li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+@media (max-width: 960px) {
+  .contact__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .contact__grid > :last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .contact__grid h3 {
+    min-height: 0;
+  }
+}

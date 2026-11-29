@@ -18,7 +18,7 @@ export const conference = {
     department: "Department of Physics",
     address: "Durgapur-713209, West Bengal, India",
     website: null, // TODO: institute website URL
-    description: null, // TODO: 2–3 sentence description of NIT Durgapur
+    description: "The Department of Physics at the National Institute of Technology Durgapur is organizing I-CoNNECT 2027, bringing together research across seven multidisciplinary tracks.",
   },
 
   coSponsorStatement: "Technically co-sponsored by IEEE West Bengal",
@@ -26,11 +26,11 @@ export const conference = {
   venue: null, // TODO: Confirm conference venue (brochure marks this as TODO)
 
   overview: [
-    "I-CoNNECT 2027 is an international conference organised by the Department of Physics, National Institute of Technology Durgapur, West Bengal, India, and technically co-sponsored by IEEE West Bengal.",
-    "The conference invites prospective authors to submit original research papers that are not being considered for publication and have not been published elsewhere. Authors are invited to describe new theoretical and/or experimental research results across seven broad research tracks, not limited to the listed areas.",
+    "I-CoNNECT 2027 is an international research conference organized by the Department of Physics, National Institute of Technology Durgapur, West Bengal, India. The conference will take place from 3 to 5 September 2027 and is technically co-sponsored by IEEE West Bengal.",
+    "The conference provides a forum for presenting original theoretical and experimental research across seven broad tracks, spanning computing, electronics, communications, energy, intelligent systems and civil engineering. Contributions are invited from researchers working in these and related areas.",
   ],
 
   objectives: [], // TODO: the brochure does not list conference objectives.
 
-  proceedings: "Accepted and presented papers are submitted to the IEEE Xplore digital library.",
+  proceedings: "Accepted papers must be presented in person by a registered author for inclusion in the conference proceedings and subsequent submission to the IEEE Xplore digital library.",
 };

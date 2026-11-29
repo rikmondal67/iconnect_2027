@@ -15,7 +15,7 @@ export default function Contact() {
         <div className="container contact-page">
           <div>
             <h2>Venue</h2>
-            {venue ? <p>{venue}</p> : <Placeholder>conference venue (set `venue` in data/contact.js).</Placeholder>}
+            {venue ? <p>{venue}</p> : <Placeholder>The conference venue will be announced once confirmed.</Placeholder>}
           </div>
           <div>
             <h2>Organizing Institute</h2>

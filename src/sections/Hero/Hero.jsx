@@ -81,7 +81,7 @@ export default function Hero() {
                   "/author-guidelines"
                 )}
               >
-                Submit Paper
+                {links.cmtSubmission ? "Submit Paper" : "Submission Guidelines"}
               </Button>
 
               <Button
@@ -91,7 +91,7 @@ export default function Hero() {
                   "/registration"
                 )}
               >
-                Register Now
+                {links.registration ? "Register Now" : "Registration Details"}
               </Button>
 
             </div>
